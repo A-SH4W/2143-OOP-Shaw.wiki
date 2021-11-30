@@ -1,3 +1,3 @@
-#Welcome to the 2143-OOP-Shaw wiki!
+# Welcome to the 2143-OOP-Shaw wiki!
 
-###Navigate the side bar to locate terms ->
+### Navigate the side bar to locate terms ->
