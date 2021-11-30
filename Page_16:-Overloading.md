@@ -1,0 +1,2 @@
+# Definition:
+Overloading is a programming feature which allows us to have more than one function with the same name but different parameter lists. This gives our functions an added layer of versatility.
